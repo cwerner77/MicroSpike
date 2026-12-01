@@ -160,7 +160,7 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
-        "min_via_annular_width": 0.05,
+        "min_via_annular_width": 0.1,
         "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -252,7 +252,7 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.45,
+          "diameter": 0.5,
           "drill": 0.3
         },
         {
@@ -717,7 +717,7 @@
         "uuid": "c6940f43-4561-410a-9c44-902d537c7484"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-297,A1,C1-92,D1-8,FID1-4,H1-8,J1-10,Q1-120,R1-210,U1-81,V1",
+    "used_designators": "#FLG1-2,#PWR1-379,A1,C1-92,D1-16,FID1-4,H1-8,J1-10,Q1-165,R1-317,RV1-8,U1-81,V1",
     "variants": []
   },
   "sheets": [
