@@ -6,7 +6,7 @@ A powerful and flexible experimental board for exploring SNN technology. This pr
 
 ## Project parts
 - Electronics: Schematics and PCB design
-- Microcontroller programs usable with https://www.pjrc.com/store/teensy41.html and 
+- Microcontroller programs usable with https://docs.arduino.cc/hardware/nano-esp32/ and 
 - Circuit simulation usable with https://www.falstad.com/circuit/
 
 ## Prerequisites
